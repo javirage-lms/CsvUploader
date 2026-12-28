@@ -1,0 +1,6 @@
+external_code,email,full_name,credit_limit
+CUST-001,ana@example.com,Ana García,1500.00
+CUST-002,correo-no-valido,Luis Pérez,500.00
+CUST-001,ana.dup@example.com,Ana Duplicada,200.00
+CUST-003,marta@example.com,Marta López,-10.00
+CUST-004,carlos@example.com,Carlos Ruiz,"2500,50"
